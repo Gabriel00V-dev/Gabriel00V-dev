@@ -17,8 +17,8 @@ Comecei programando em **C++** no primeiro ano da faculdade e é a linguagem que
 
 #### Projetos
 
-<a href="https://github.com/Gabriel00V-dev/Projeto-LP-6">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Gabriel00V-dev&repo=Projeto-LP-6&theme=tokyonight&hide_border=true" alt="Projeto-LP-6"/>
+<a href="https://github.com/Gabriel00V-dev/Sistema-de-Gerenciamento-de-Clinicas">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Gabriel00V-dev&repo=Sistema-de-Gerenciamento-de-Clinicas&theme=tokyonight&hide_border=true" alt="Sistema-de-Gerenciamento-de-Clinicas"/>
 </a>
 <a href="https://github.com/Gabriel00V-dev/consumir_API">
   <img src="https://github-readme-stats.vercel.app/api/pin/?username=Gabriel00V-dev&repo=consumir_API&theme=tokyonight&hide_border=true" alt="consumir_API"/>
