@@ -30,7 +30,7 @@ Comecei programando em **C++** no primeiro ano da faculdade e é a linguagem que
   <img src="https://github-readme-stats.vercel.app/api/pin/?username=Gabriel00V-dev&repo=Estudos-em-Java&theme=tokyonight&hide_border=true" alt="Estudos-em-Java"/>
 </a>
 
-- **[Projeto-LP-6](https://github.com/Gabriel00V-dev/Projeto-LP-6)**: sistema de gerenciamento de clínicas feito em equipe. API REST em Node.js com TypeScript, banco no Supabase e app mobile em React Native.
+- **[Sistema de Gerenciamento de Clínicas](https://github.com/Gabriel00V-dev/Projeto-LP-6)**: sistema de gerenciamento de clínicas feito em equipe. API REST em Node.js com TypeScript, banco no Supabase e app mobile em React Native.
 - **[consumir_API](https://github.com/Gabriel00V-dev/consumir_API)**: consulta CNPJs na BrasilAPI pelo servidor em PHP, salva no MySQL e tem CRUD completo. Separado em camadas, com validação no servidor e prepared statements.
 - **[graduacao-ciencia-da-computacao](https://github.com/Gabriel00V-dev/graduacao-ciencia-da-computacao)**: o que programei na faculdade, de 2023 a 2026, por ano. Começa em C++ (vetores, ponteiros, alocação dinâmica, arquivos) e segue para estruturas de dados.
 - **[Estudos-em-Java](https://github.com/Gabriel00V-dev/Estudos-em-Java)**: mais de 180 commits de exercícios, de fundamentos a POO, exceções, coleções e streams.
