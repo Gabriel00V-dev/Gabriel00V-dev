@@ -9,7 +9,7 @@ Comecei programando em **C++** no primeiro ano da faculdade e é a linguagem que
 **Agora estou**
 - publicando os códigos da graduação, organizados por ano
 - estudando estruturas de dados e algoritmos em C++
-- procurando estágio ou vaga júnior em back-end
+- procurando vaga júnior em back-end
 
 <a href="https://www.linkedin.com/in/gabriel-vasconcelos-814988309/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 
