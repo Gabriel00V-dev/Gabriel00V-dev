@@ -38,7 +38,7 @@ Comecei programando em **C++** no primeiro ano da faculdade e é a linguagem que
 
 #### Ferramentas
 
-<img src="https://skillicons.dev/icons?i=cpp,java,ts,nodejs,php,mysql,supabase,docker,git,linux" alt="C++, Java, TypeScript, Node.js, PHP, MySQL, Supabase, Docker, Git, Linux"/>
+<img src="https://skillicons.dev/icons?i=cpp,java,ts,nodejs,mysql,docker,git,linux" alt="C++, Java, TypeScript, Node.js, MySQL, Docker, Git, Linux"/>
 
 #### Atividade
 
